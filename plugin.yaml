@@ -1,13 +1,17 @@
 name: identyclaw-webhooks
-label: IdentyClaw Webhooks
+label: IdentyClaw Webhooks (DEPRECATED)
 kind: platform
 version: 0.1.1
+deprecated: true
+replacement: https://github.com/discernible-io/hermes-identyclaw/tree/main/packages/webhooks
 description: >
-  RODiT-signed webhook ingress on /hooks/wake and /hooks/agent (Ed25519 via
-  auth sidecar). Separate from Hermes HMAC /webhooks/{route}. Provides
-  send_rodit_webhook outbound tool. Repo: discernible-io/hermes-identyclaw-webhook;
-  plugin id / install directory: identyclaw-webhooks.
+  DEPRECATED — use discernible-io/hermes-identyclaw packages/webhooks (catalog
+  identyclaw-webhooks). This standalone repo (hermes-identyclaw-webhook) is
+  archived and will not receive feature work. Historical SHA pins remain
+  readable only.
 author: Discernible IO
+homepage: https://github.com/discernible-io/hermes-identyclaw/tree/main/packages/webhooks
+tags: [deprecated, webhooks, rodit, passport]
 manifest_version: 2
 api_version: 1
 provides_tools:
